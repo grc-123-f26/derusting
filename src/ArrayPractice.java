@@ -18,5 +18,16 @@ public class ArrayPractice {
      * 
      * Arrays start at index 0
      */
+     String[] list = {"Bob", "Steve", "Gary", "John"};
+    System.out.println(list[2]);
+    System.out.println(list.length);
+    for (int i = 0; i < list.length; i++)
+    {
+      System.out.println(list[i]);
+    }
+    for (String word : list)
+    {
+      System.out.println(word);
+    }
   }
 }

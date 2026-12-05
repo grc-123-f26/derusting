@@ -20,6 +20,18 @@ public class NumberPractice {
      * Example: 
      * 7 / 3 = 2 when performing int division
      */
+    float num1 = -5;
+    int num2 = 78;
+    System.out.println(num2 & 3);
 
+    if (num2 % 2 == 0)
+    {
+      System.out.println("Even");
+    }
+    else
+    {
+      System.out.println("Odd");
+    }
+    System.out.println(num2 / 2);
   }
 }

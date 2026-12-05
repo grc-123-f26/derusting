@@ -1,3 +1,7 @@
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
 public class ListPractice {
 
 
@@ -32,5 +36,27 @@ public class ListPractice {
      * Otherwise, if you're iterating the in the conventional order and don't need the
      * index values a for-each loop is cleaner.
      */
+    List<String> lists = new ArrayList<>();
+    lists.add("bob");
+    lists.add("steve");
+    lists.add("bill");
+    System.out.println(lists.get(1));
+    lists.set(1, "john");
+    lists.add(0, "paul");
+    System.out.println(lists.contains("bob"));
+
+    for (int i = 0; i < lists.size(); i++)
+    {
+      System.out.println(lists.get(i));
+    }
+
+    System.out.println("\n");
+    Collections.sort(lists);
+
+    for (String word : lists)
+    {
+      System.out.println(word);
+    }
+
   }
 }

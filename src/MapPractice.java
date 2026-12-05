@@ -1,4 +1,5 @@
-
+import java.util.HashMap;
+import java.util.Map;
 
 public class MapPractice {
   public static void main(String[] args) {
@@ -39,5 +40,29 @@ public class MapPractice {
      * Example: If you want to hold the student ID numbers of everyone in a course,
      * and you don't care about any ordering.
      */
+    Map<String, Integer> map = new HashMap<>();
+     map.put("john", 0);
+    map.put("steve", 1);
+    map.put("dana", 2);
+
+    System.out.println(map.get("john"));
+    System.out.println(map.size());
+    map.put("john", 4);
+    System.out.println(map.containsKey("scott"));
+    System.out.println(map.containsValue(4));
+
+    for (String word : map.keySet())
+    {
+      System.out.println(word);
+    }
+    for (Integer value : map.values())
+    {
+      System.out.println(value);
+    }
+    for (Map.Entry<String, Integer> entry : map.entrySet())
+    {
+      System.out.println(entry.getKey());
+      System.out.println(entry.getValue());
   }
+}
 }
