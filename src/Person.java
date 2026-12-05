@@ -6,14 +6,20 @@
 public class Person {
   // Declare a public String instance variable for the name of the person
   // Declare a private int instance variable for the age of the person
-
+  public String name;
+  public int age;
 
   // Create a constructor that takes the name and age of the person
   // and assigns it to the instance variables
-
+  public Person (String name, int age) {
+    this.name = name;
+    this.age = age;
+  }
 
   // Create a toString method that gives the name and age of the person
-
+  public String toString() {
+    return name + "'s age is " + age;
+  }
 
   // Implement the below public instance method "birthYear"
   // There should NOT be any print statement in this method.
@@ -28,26 +34,29 @@ public class Person {
    * @return The year the person was born
    */
   // (create the instance method here)
-
+  public int birthYear(int currentYear) {
+    return currentYear - age;
+  }
 
   public static void main(String[] args) {
     // Create an instance of Person
-
+    Person person = new Person("Jim", 30);
     // Create another instance of Person with a different name and age and
     // assign it to a different variable
-
+    Person newPerson = new Person("Jimothy", 30);
     // Print the first person
-
+    System.out.println(person);
     // Print the second person
-
+    System.out.println(newPerson);
     // Get the name of the first person and store it in a local variable
-
+    String firstPersonName = person.name;
+    System.out.println(firstPersonName);
     // Using the birthYear method, get the birth year of the first person
     // and store it in a local variable. Input the actual current year (e.g. 2025)
     // as the argument.
-
+    int firstPersonBirth = person.birthYear(2026);
     // In a separate statement, print the local variable holding the birth year.
-
+    System.out.println(firstPersonBirth);
     /**
      * Terminology!
      * 
