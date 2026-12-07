@@ -18,5 +18,22 @@ public class ArrayPractice {
      * 
      * Arrays start at index 0
      */
+
+    String[] array = new String[4];
+
+    array[0] = "Apple";
+    array[1] = "Banana";
+    array[2] = "Orange";
+    array[3] = "Mango";
+
+    System.out.println(array[2]);
+    System.out.println(array.length);
+
+    for (int i = 0; i < array.length; i++) {
+      System.out.println(array[i]);
+    }
+    for (String item : array) {
+      System.out.println(item);
+    }
   }
 }
