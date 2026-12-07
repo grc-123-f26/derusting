@@ -21,5 +21,24 @@ public class NumberPractice {
      * 7 / 3 = 2 when performing int division
      */
 
+    float decimalNum = -5.1f;
+    System.out.println("Float num " + decimalNum);
+
+    int num = 4;
+
+    int remainder = num % 3;
+    System.out.println("Remainder is " + remainder);
+
+    if(num % 2 == 0)
+    {
+      System.out.println("Even");
+    }
+    else
+    {
+      System.out.println("Odd");
+    }
+
+    int division = num / 2;
+    System.out.println("The result of the division is " + division); 
   }
 }
