@@ -1,22 +1,28 @@
 public class ArrayPractice {
-  public static void main(String[] args) {
-    // Create an array of Strings of size 4
+    public static void main(String[] args) {
+        // Create an array of Strings of size 4
+        String[] words = new String[4];
 
-    // Set the value of the array at each index to be a different String
-    // It's OK to do this one-by-one
+        // Set each index to a different String
+        words[0] = "apple";
+        words[1] = "banana";
+        words[2] = "orange";
+        words[3] = "grape";
 
-    // Get the value of the array at index 2
+        // Get the value at index 2
+        System.out.println(words[2]);
 
-    // Get the length of the array
+        // Get the length of the array
+        System.out.println(words.length);
 
-    // Iterate over the array using a traditional for loop and print out each item
+        // Print each item using a traditional for loop
+        for (int i = 0; i < words.length; i++) {
+            System.out.println(words[i]);
+        }
 
-    // Iterate over the array using a for-each loop and print out each item
-
-    /*
-     * Reminder!
-     * 
-     * Arrays start at index 0
-     */
-  }
+        // Print each item using a for-each loop
+        for (String word : words) {
+            System.out.println(word);
+        }
+    }
 }

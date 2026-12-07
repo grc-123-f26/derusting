@@ -1,29 +1,45 @@
-public class SetPractice {
-  public static void main(String[] args) {
-    // Create a HashSet of Strings and assign it to a variable of type Set
+public class Person {
+    // Instance variables
+    public String name;
+    private int age;
 
-    // Add 3 elements to the set
-    // (It's OK to do it one-by-one)
+    // Constructor
+    public Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
 
-    // Check whether the Set contains a given String
+    // Return the person's name and age
+    @Override
+    public String toString() {
+        return name + ", age " + age;
+    }
 
-    // Remove an element from the Set
+    // Return the birth year without printing
+    public int birthYear(int currentYear) {
+        return currentYear - age;
+    }
 
-    // Get the size of the Set
+    public static void main(String[] args) {
+        // Create the first person
+        Person first = new Person("Elham", 20);
 
-    // Iterate over the elements of the Set, printing each one on a separate line
+        // Create a different person
+        Person second = new Person("Ali", 22);
 
-    /*
-     * Warning!
-     * 
-     * The iteration order over the items in a HashSet is NOT GUARANTEED.
-     * 
-     * Even running the exact same program multiple times may give different results.
-     * Do not use a HashSet if order is important! You can use a TreeSet if you
-     * want items in sorted order, or an array or List if you want them in a specified
-     * order.
-     * 
-     * Also remember that sets do NOT have duplicates.
-     */
-  }
+        // Print the first person
+        System.out.println(first);
+
+        // Print the second person
+        System.out.println(second);
+
+        // Store the first person's name in a local variable
+        String firstName = first.name;
+
+        // Store the first person's birth year in a local variable
+        int year = first.birthYear(2026);
+
+        // Print the birth year separately
+        System.out.println(year);
+    }
 }
