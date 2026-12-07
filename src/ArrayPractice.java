@@ -1,5 +1,3 @@
-import java.lang.reflect.Array;
-
 public class ArrayPractice {
   public static void main(String[] args) {
     // Create an array of Strings of size 4
