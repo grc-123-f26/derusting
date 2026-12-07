@@ -50,6 +50,7 @@ public int birthYear(int curYear) {
     System.out.println(p2);
     // Get the name of the first person and store it in a local variable
     String p1String = p1.name;
+    System.out.println(p1String);
     // Using the birthYear method, get the birth year of the first person
     // and store it in a local variable. Input the actual current year (e.g. 2025)
     // as the argument.
