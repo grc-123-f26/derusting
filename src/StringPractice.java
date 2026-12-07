@@ -1,32 +1,43 @@
+import java.util.ArrayList;
+
 public class StringPractice {
-  public static void main(String[] args) {
-    // Create a string with at least 5 characters and assign it to a variable
+    public static void main(String[] args) {
+        // Create a String with at least 5 characters
+        String text = "Hello";
 
-    // Find the length of the string
+        // Find the length
+        System.out.println(text.length());
 
-    // Concatenate (add) two strings together and reassign the result
+        // Concatenate two Strings and reassign the result
+        text = text + " world";
 
-    // Find the value of the character at index 3
+        // Get the character at index 3
+        System.out.println(text.charAt(3));
 
-    // Check whether the string contains a given substring (i.e. does the string have "abc" in it?)
+        // Check whether the String contains a substring
+        System.out.println(text.contains("world"));
 
-    // Iterate over the characters of the string, printing each one on a separate line
+        // Print each character on a separate line
+        for (int i = 0; i < text.length(); i++) {
+            System.out.println(text.charAt(i));
+        }
 
-    // Create an ArrayList of Strings and assign it to a variable
+        // Create an ArrayList of Strings
+        ArrayList<String> words = new ArrayList<>();
 
-    // Add multiple strings to the List (OK to do one-by-one)
+        // Add multiple Strings
+        words.add("apple");
+        words.add("banana");
+        words.add("orange");
 
-    // Join all of the strings in the list together into a single string separated by commas
-    // Use a built-in method to achieve this instead of using a loop
+        // Join the Strings with commas using a built-in method
+        String joined = String.join(",", words);
+        System.out.println(joined);
 
-    // Check whether two strings are equal
+        // Check whether two Strings are equal
+        String first = "apple";
+        String second = "apple";
 
-    /*
-     * Reminder!
-     * 
-     * When comparing objects in Java we typically want to use .equals, NOT ==.
-     * 
-     * We use == when comparing primitives (e.g. int or char).
-     */
-  }
+        System.out.println(first.equals(second));
+    }
 }

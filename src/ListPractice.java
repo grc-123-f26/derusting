@@ -1,36 +1,40 @@
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
 public class ListPractice {
+    public static void main(String[] args) {
+        // Create an empty ArrayList assigned to a List variable
+        List<String> names = new ArrayList<>();
 
+        // Add 3 elements
+        names.add("Ali");
+        names.add("Omar");
+        names.add("Sara");
 
-  public static void main(String[] args) {
-    // Create an empty ArrayList of Strings and assign it to a variable of type List
+        // Print the element at index 1
+        System.out.println(names.get(1));
 
-    // Add 3 elements to the list (OK to do one-by-one)
+        // Replace the element at index 1
+        names.set(1, "Ahmed");
 
-    // Print the element at index 1
+        // Insert a new element at index 0
+        names.add(0, "Elham");
 
-    // Replace the element at index 1 with a new value
-    // (Do not insert a new value. The length of the list should not change)
+        // Check whether the list contains a certain String
+        System.out.println(names.contains("Ali"));
 
-    // Insert a new element at index 0 (the length of the list will change)
+        // Print each index and value using a traditional for loop
+        for (int i = 0; i < names.size(); i++) {
+            System.out.println(i + ": " + names.get(i));
+        }
 
-    // Check whether the list contains a certain string
+        // Sort the list
+        Collections.sort(names);
 
-    // Iterate over the list using a traditional for-loop.
-    // Print each index and value on a separate line
-
-    // Sort the list using the Collections library
-
-    // Iterate over the list using a for-each loop
-    // Print each value on a second line
-
-    /*
-     * Usage tip!
-     * 
-     * Use a traditional for-loop when you need to use the index or you need to iterate in an
-     * unconventional order (e.g. backwards)
-     * 
-     * Otherwise, if you're iterating the in the conventional order and don't need the
-     * index values a for-each loop is cleaner.
-     */
-  }
+        // Print each value using a for-each loop
+        for (String name : names) {
+            System.out.println(name);
+        }
+    }
 }
