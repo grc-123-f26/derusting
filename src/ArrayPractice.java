@@ -15,11 +15,16 @@ public class ArrayPractice {
     System.out.println(val2);
 
     // Get the length of the array
-
+    int len = colors.length;
+    System.out.println("Arr len: " + len);
     // Iterate over the array using a traditional for loop and print out each item
-
+    for (int i = 0; i < colors.length; i++) {
+      System.out.println("color " + (i+1) + " " + colors[i]);
+    }
     // Iterate over the array using a for-each loop and print out each item
-
+    for (String string : colors) {
+      System.out.println(string);
+    }
     /*
      * Reminder!
      * 
