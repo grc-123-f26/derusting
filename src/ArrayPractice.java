@@ -4,7 +4,11 @@ public class ArrayPractice {
     String[] words = new String [4];
     // Set the value of the array at each index to be a different String
     // It's OK to do this one-by-one
-    String[] words = {"Tom", "Jerry", "Neymar", "Jacob"};
+    words[0] = "Tom";
+    words[1] = "Jerry";
+    words[2] = "Neymar";
+    words[3] = "Jacob";
+    
     // Get the value of the array at index 2
     String third = words[2];
     System.out.println("Index 2: " + third);
